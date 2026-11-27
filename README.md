@@ -4,6 +4,12 @@
 
 [GitHub Pages에서 플레이](https://ilb72.github.io/rhythm-dodge/)
 
+## 플레이 화면
+
+![스토리 모드에서 꿀병을 든 봉제곰이 두 레인에서 날아오는 벌을 피하는 장면. 상단에는 출구 진행도와 체력바가 보입니다.](docs/images/gameplay.png)
+
+[이전 버전의 시작 화면](docs/images/start-screen.jpg)
+
 ## 모드
 
 | 모드 | 목표 |
