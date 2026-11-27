@@ -1,20 +1,13 @@
-# Rhythm Dodge image assets
+# Rhythm Dodge 에셋
 
-The image generation tool was unavailable in this session, so no generated images are claimed or included. The game is wired to load the local files below when they are added. Missing or invalid files fall back to the existing canvas artwork; image loading does not block starting or playing.
+현재 게임과 카툰은 [generated/plush-hive/](generated/plush-hive/)를 사용합니다. 게임은 [index.html](../index.html)의 `ASSET_PATHS`와 [src/cartoon.js](../src/cartoon.js)의 에셋 목록에서 같은 폴더의 파일을 불러옵니다.
 
-| Path | Purpose | Suggested source |
-| --- | --- | --- |
-| `background-neon-16x9.png` | 16:9 playfield background | 3840×2160, opaque |
-| `note-cyan.png` | Top-lane regular note | transparent, 512×192 |
-| `note-emerald.png` | Bottom-lane regular note | transparent, 512×192; same shape as cyan |
-| `long-head-cyan.png` | Top-lane long-note head | transparent, 512×192 |
-| `long-body-cyan-tile.png` | Top-lane seamless repeat tile | transparent, 256×96 |
-| `long-tail-cyan.png` | Top-lane long-note tail | transparent, 256×192 |
-| `long-head-emerald.png` | Bottom-lane long-note head | transparent, 512×192; same shape as cyan |
-| `long-body-emerald-tile.png` | Bottom-lane seamless repeat tile | transparent, 256×96; same shape as cyan |
-| `long-tail-emerald.png` | Bottom-lane long-note tail | transparent, 256×192; same shape as cyan |
-| `boss-core.png` | Boss core sprite | transparent, 512×512 |
+| 경로 | 내용 |
+| --- | --- |
+| [production-v1/](generated/plush-hive/production-v1/) | 벌 왕국 회랑, 전실, 숲, 일벌과 소품 |
+| [production-v2/](generated/plush-hive/production-v2/) | 봉제곰의 레인 전환·달리기·착지 포즈와 윗길 발판 |
+| [queen-v4/](generated/plush-hive/queen-v4/) | 여왕벌 순찰·돌진 스프라이트 |
+| [cartoon/](generated/plush-hive/cartoon/) | 카툰의 입구와 동굴집 배경 |
+| [honey-jar.png](generated/plush-hive/honey-jar.png) | 회복 아이템과 스토리의 추가 획득 아이콘 |
 
-All paths are relative to `index.html`. Keep the background center dark so the two lanes, notes, simultaneous guide, judgement line, and UI remain legible. The long-note artwork is drawn from a shared head coordinate; the body tiles repeat and the tail stays at the end coordinate.
-
-Ready-to-use prompts for these files are in [ASSET_PROMPTS.md](ASSET_PROMPTS.md).
+구형 우주선 PNG와 당시의 에셋 가이드(`assets/generated/README.txt`)는 [ZIP](../archives/space-dodge-assets-20261127.zip)에 있습니다. 내부 `MANIFEST.json`에서 원래 상대 경로와 SHA-256을 확인할 수 있습니다.

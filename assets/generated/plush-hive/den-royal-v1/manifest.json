@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "artRoot": "assets/generated/plush-hive/den-royal-v1/",
+  "pathsRelativeToManifest": true,
+  "logicalViewport": [800, 450],
+  "successReplacements": [
+    {
+      "replacesId": "success-03-arrive-home",
+      "replacesFile": "success/03-arrive-home.png",
+      "file": "success/03-arrive-at-den.png",
+      "title": "동굴집에 도착",
+      "alt": "갈라진 나무를 뒤로한 곰이 닫힌 꿀병을 품고 이끼 낀 바위 아래의 집에 들어선다.",
+      "v5": "B07–B08",
+      "j1": "bear-held-closed",
+      "pixelSize": [1600, 900],
+      "fit": "contain"
+    },
+    {
+      "replacesId": "success-04-honey-at-home",
+      "replacesFile": "success/04-honey-at-home.png",
+      "file": "success/04-honey-in-den.png",
+      "title": "동굴집에서 맛보는 꿀",
+      "alt": "곰이 타원 러그에 앉아 앞발에 묻은 꿀을 맛본다. 열린 꿀병은 옆의 낮은 돌 위에 있다.",
+      "v5": "B09",
+      "j1": "stone-stand-open",
+      "pixelSize": [1600, 900],
+      "fit": "contain"
+    }
+  ],
+  "boss": {
+    "sourceFacing": "left",
+    "movementForLeftApproach": "right-to-left",
+    "flipForLeftApproach": false,
+    "pixelSize": [510, 340],
+    "drawWidth": 68,
+    "drawHeight": 45.3333,
+    "anchorPx": [255, 170],
+    "anchorNormalized": [0.5, 0.5],
+    "poses": {
+      "approach": "sprites/queen-approach-left.png",
+      "charge": "sprites/queen-charge-left.png"
+    }
+  },
+  "resultCard": {
+    "treatment": "css",
+    "frameImage": null
+  },
+  "reviewOnly": [
+    "review/den-sequence-800-v5.png",
+    "review/den-sequence-320-v5.png",
+    "review/queen-scale-800.png",
+    "review/queen-scale-320.png"
+  ]
+}

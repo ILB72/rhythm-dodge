@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "units": "logicalCanvasPixelsAt800x450",
+  "sprites": {
+    "pixelSize": [
+      512,
+      512
+    ],
+    "drawSize": [
+      128,
+      128
+    ],
+    "footPivot": [
+      64,
+      115
+    ],
+    "origin": "top-left",
+    "facing": "right",
+    "collision": "use selected lane, not sprite bounds",
+    "modes": {
+      "unladen": {
+        "run": [
+          "sprites/bear/run-01.png",
+          "sprites/bear/run-02.png",
+          "sprites/bear/run-03.png",
+          "sprites/bear/run-04.png"
+        ],
+        "poses": {
+          "lane-up": "sprites/bear/lane-up.png",
+          "lane-down": "sprites/bear/lane-down.png",
+          "dodge-tuck": "sprites/bear/dodge-tuck.png",
+          "dodge-land": "sprites/bear/dodge-land.png",
+          "hit-flinch": "sprites/bear/hit-flinch.png"
+        }
+      },
+      "carryingJ1": {
+        "run": [
+          "sprites/bear/j1-run-01.png",
+          "sprites/bear/j1-run-02.png",
+          "sprites/bear/j1-run-03.png",
+          "sprites/bear/j1-run-04.png"
+        ],
+        "poses": {
+          "lane-up": "sprites/bear/j1-lane-up.png",
+          "lane-down": "sprites/bear/j1-lane-down.png",
+          "dodge-tuck": "sprites/bear/j1-dodge-tuck.png",
+          "dodge-land": "sprites/bear/j1-dodge-land.png",
+          "hit-flinch": "sprites/bear/j1-hit-flinch.png"
+        },
+        "jarInPixels": true,
+        "jarState": "closed",
+        "bowAnchorRun": [
+          84,
+          62
+        ],
+        "bowAnchorPoses": {
+          "lane-up": [
+            84,
+            59
+          ],
+          "lane-down": [
+            84,
+            59
+          ],
+          "dodge-tuck": [
+            84,
+            68
+          ],
+          "dodge-land": [
+            84,
+            60
+          ],
+          "hit-flinch": [
+            83,
+            50
+          ]
+        }
+      }
+    },
+    "runPhases": [
+      "near-foot-contact",
+      "near-foot-passing",
+      "far-foot-contact",
+      "far-foot-passing"
+    ],
+    "timingMsSuggested": {
+      "runFrame": 85,
+      "laneTransferBody": 70,
+      "tuck": 45,
+      "contact": 55,
+      "flinch": 95
+    }
+  },
+  "upperLane": {
+    "file": "foreground/upper-lane-felt-tile.png",
+    "pixelSize": [
+      512,
+      72
+    ],
+    "drawSize": [
+      128,
+      18
+    ],
+    "surfaceOffsetY": 2,
+    "repeat": "x",
+    "floorYAt800x450": 239.5
+  },
+  "previews": {
+    "unladen": "previews/unladen-at-game-size.png",
+    "carryingJ1": "previews/carrying-j1-at-game-size.png",
+    "placement": "previews/upper-lane-at-game-size.png"
+  }
+}

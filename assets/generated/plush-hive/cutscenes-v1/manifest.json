@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "artRoot": "assets/generated/plush-hive/cutscenes-v1/",
+  "format": "png",
+  "pixelSize": [
+    1600,
+    900
+  ],
+  "logicalViewport": [
+    800,
+    450
+  ],
+  "defaultFit": "contain",
+  "captionMode": "overlay-outside-art",
+  "pathsRelativeToManifest": true,
+  "groups": {
+    "opening": [
+      {
+        "id": "opening-01-wrong-entrance",
+        "file": "opening/01-wrong-entrance.png",
+        "title": "잘못 들어선 입구",
+        "alt": "곰이 숲에서 옆문 E1에 들어선다.",
+        "v5": "A01–A02",
+        "suggestedHoldMs": 1450,
+        "props": {
+          "J1": "absent",
+          "J2": "absent",
+          "U1": "absent"
+        }
+      },
+      {
+        "id": "opening-02-lost-at-pillar",
+        "file": "opening/02-lost-at-pillar.png",
+        "title": "같은 기둥, 두 번째",
+        "alt": "빈 윗칸이 있는 기둥 M1 앞에 다시 돌아온 곰이 황금빛 창고 문을 본다.",
+        "v5": "A03–A05",
+        "suggestedHoldMs": 1650,
+        "props": {
+          "J1": "offscreen",
+          "J2": "offscreen",
+          "U1": "offscreen"
+        }
+      },
+      {
+        "id": "opening-03-find-honey-storage",
+        "file": "opening/03-find-honey-storage.png",
+        "title": "꿀 창고",
+        "alt": "기둥 뒤의 곰이 열린 J2와 닫힌 J1, 선반의 숟가락을 찾아낸다.",
+        "v5": "A06–A08",
+        "suggestedHoldMs": 1750,
+        "props": {
+          "J1": "shelf-right-closed",
+          "J2": "shelf-left-open",
+          "U1": "on-shelf"
+        }
+      },
+      {
+        "id": "opening-04-first-taste",
+        "file": "opening/04-first-taste.png",
+        "title": "첫맛",
+        "alt": "곰이 오른칸에서 꺼낸 열린 J1을 들고 숟가락 끝으로 꿀을 맛본다.",
+        "v5": "A09–A11",
+        "suggestedHoldMs": 1600,
+        "props": {
+          "J1": "bear-held-open",
+          "J2": "shelf-left-open",
+          "U1": "bear-held"
+        }
+      },
+      {
+        "id": "opening-05-caught-overeating",
+        "file": "opening/05-caught-overeating.png",
+        "title": "먹다가 발각",
+        "alt": "곰이 꿀을 더 퍼먹다 돌아온 일벌과 눈이 마주친다.",
+        "v5": "A12–A14",
+        "suggestedHoldMs": 1600,
+        "props": {
+          "J1": "bear-held-open",
+          "J2": "shelf-left-open",
+          "U1": "bear-held"
+        }
+      },
+      {
+        "id": "opening-06-close-jar",
+        "file": "opening/06-close-jar.png",
+        "title": "뚜껑을 닫고",
+        "alt": "곰이 선반에 숟가락을 돌려놓고 J1의 천 뚜껑을 닫는다.",
+        "v5": "A15",
+        "suggestedHoldMs": 1200,
+        "props": {
+          "J1": "bear-held-closing",
+          "J2": "shelf-left-open",
+          "U1": "on-shelf"
+        }
+      },
+      {
+        "id": "opening-07-run-through-n",
+        "file": "opening/07-run-through-n.png",
+        "title": "왕국 안쪽으로",
+        "alt": "곰이 닫힌 J1을 품고 오른쪽의 실내 아치 N으로 달린다.",
+        "v5": "A16",
+        "suggestedHoldMs": 1500,
+        "props": {
+          "J1": "bear-held-closed",
+          "J2": "shelf-left-open",
+          "U1": "on-shelf"
+        }
+      }
+    ],
+    "success": [
+      {
+        "id": "success-01-cross-exit-x",
+        "file": "success/01-cross-exit-x.png",
+        "title": "출구 X 너머",
+        "alt": "곰이 닫힌 J1과 함께 금색 이중 표식이 있는 X 문턱을 넘는다.",
+        "v5": "B01–B02",
+        "suggestedHoldMs": 1450,
+        "props": {
+          "J1": "bear-held-closed",
+          "J2": "offscreen-storage",
+          "U1": "offscreen-storage"
+        }
+      },
+      {
+        "id": "success-02-lose-bees-at-root",
+        "file": "success/02-lose-bees-at-root-v7.png",
+        "title": "나무뿌리 뒤로",
+        "alt": "곰은 갈라진 나무 뿌리 뒤로 숨고 일벌은 먼 길로 날아간다.",
+        "v5": "B03–B06",
+        "suggestedHoldMs": 1700,
+        "props": {
+          "J1": "bear-held-closed",
+          "J2": "offscreen-storage",
+          "U1": "offscreen-storage"
+        }
+      },
+      {
+        "id": "success-03-arrive-home",
+        "file": "success/03-arrive-home.png",
+        "title": "집에 도착",
+        "alt": "집 문 앞에서 숲을 돌아보던 곰이 닫힌 J1을 품고 안으로 들어선다.",
+        "v5": "B07–B08",
+        "suggestedHoldMs": 1400,
+        "props": {
+          "J1": "bear-held-closed",
+          "J2": "offscreen-storage",
+          "U1": "offscreen-storage"
+        }
+      },
+      {
+        "id": "success-04-honey-at-home",
+        "file": "success/04-honey-at-home.png",
+        "title": "러그에서 맛보는 꿀",
+        "alt": "곰이 러그에 앉아 다시 연 J1의 꿀을 묻힌 앞발을 맛본다.",
+        "v5": "B09",
+        "suggestedHoldMs": 2100,
+        "props": {
+          "J1": "rug-open",
+          "J2": "offscreen-storage",
+          "U1": "offscreen-storage"
+        }
+      }
+    ],
+    "failure": [
+      {
+        "id": "failure-01-stopped-by-worker",
+        "file": "failure/01-stopped-by-worker.png",
+        "title": "일벌이 곰을 멈추다",
+        "alt": "왕국 안에서 곰이 닫힌 J1을 품고 앉는다. 일벌이 손을 펴 멈추라는 뜻을 보낸다.",
+        "v5": "F01–F03",
+        "suggestedHoldMs": 1450,
+        "props": {
+          "J1": "bear-held-closed",
+          "J2": "offscreen-storage",
+          "U1": "offscreen-storage"
+        }
+      },
+      {
+        "id": "failure-02-return-the-jar",
+        "file": "failure/02-return-the-jar.png",
+        "title": "J1을 돌려주다",
+        "alt": "회수 일벌이 닫힌 J1을 받아 왕국 안쪽으로 돌리고, 안내 일벌은 오른쪽 출구를 가리킨다.",
+        "v5": "F04–F06",
+        "suggestedHoldMs": 1700,
+        "props": {
+          "J1": "worker-held-closed",
+          "J2": "offscreen-storage",
+          "U1": "offscreen-storage"
+        }
+      },
+      {
+        "id": "failure-03-escorted-out",
+        "file": "failure/03-escorted-out.png",
+        "title": "빈손으로 문턱 밖",
+        "alt": "같은 X의 바깥. 문이 닫힌 뒤 곰이 빈손으로 옷을 털고 걸어간다.",
+        "v5": "F07–F08",
+        "suggestedHoldMs": 1600,
+        "props": {
+          "J1": "offscreen-kingdom",
+          "J2": "offscreen-storage",
+          "U1": "offscreen-storage"
+        }
+      }
+    ]
+  },
+  "handoffs": {
+    "opening": {
+      "after": "opening-07-run-through-n",
+      "event": "begin-story-play",
+      "stage": "indoor-n",
+      "facing": "right",
+      "jar": "closed"
+    },
+    "success": {
+      "before": "success-01-cross-exit-x",
+      "event": "story-exit-x-inner-boundary",
+      "lastPlayFrame": "hold-inside-x-before-crossing",
+      "facing": "right",
+      "jar": "closed"
+    },
+    "failure": {
+      "before": "failure-01-stopped-by-worker",
+      "event": "story-health-depleted",
+      "lastPlayFrame": "hold-current-corridor-and-lane-before-cut",
+      "firstIllustration": "representative-indoor-setting",
+      "jar": "closed"
+    }
+  },
+  "reviewOnly": [
+    "review/opening-rough.png",
+    "review/success-rough.png",
+    "review/failure-rough.png",
+    "review/opening-final.png",
+    "review/success-final-v5.png",
+    "review/failure-final.png",
+    "review/opening-at-800.png",
+    "review/success-at-800-v5.png",
+    "review/forest-foot-v4-v5.png",
+    "review/forest-crouch-v5-v6.png",
+    "review/forest-crouch-v6-v7.png",
+    "review/failure-at-800.png"
+  ]
+}
